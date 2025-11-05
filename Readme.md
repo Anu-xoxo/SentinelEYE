@@ -59,7 +59,7 @@ Sentinel_Eye/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/JIKS31/Sentinel-Eye.git
+git clone https://github.com/Anu-xoxo/SentinelEYE.git
 cd Sentinel-Eye
 ```
 
@@ -153,9 +153,8 @@ We are actively seeking contributors! Planned enhancements:
 
 ## 🧑‍💻 Authors
 
-- [JIKSON JIMMY](https://github.com/JIKS31)
 - [ANUGRAHA VV](https://github.com/Anu-xoxo)
-- [ARJUN NV](https://github.com/)
+- [JIKSON JIMMY](https://github.com/JIKS31)
 - [SAYANTH SANTHOSH](https://github.com/)
 
 ---
